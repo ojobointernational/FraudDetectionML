@@ -1,6 +1,5 @@
 # FraudDetectionML
-Authorization & Authentication
-This is a Next.js project bootstrapped with create-next-app. This module uses the clerk client to authorize and authenticate users. Users can signup to the application using either google or github accounts.
+This is a sample Fraud detection Application using  LogisticRegression to predict likely Fraudulent and non-fraudulent transaction based on trainings from historical data 
 
 # Requirements.txt
 import pandas as pd
